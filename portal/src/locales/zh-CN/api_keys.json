@@ -1,0 +1,62 @@
+{
+  "page.title": "🔐 API Key 管理",
+  "page.desc": "创建和管理 API Key，用于 Agent 和系统间集成认证",
+  "load_failed": "加载 API Key 失败: {{msg}}",
+
+  "create.button": "➕ 创建 API Key",
+  "create.cancel": "取消",
+  "create.form.title": "创建 API Key",
+  "create.form.user_id": "用户ID",
+  "create.form.type": "类型",
+  "create.form.scope": "Scope",
+  "create.form.expiry": "过期(天)",
+  "create.form.desc": "描述",
+  "create.form.desc_placeholder": "可选描述",
+  "create.submit": "确认创建",
+  "create.submitting": "创建中...",
+  "create.success": "✅ API Key 已创建",
+  "create.failed": "创建失败: {{msg}}",
+  "create.required_user_id": "请填写 user_id",
+  "create.reveal_warning": "⚠️ 密钥仅在创建时显示一次",
+  "create.reveal_hint": "点击上方文本全选复制",
+
+  "batch.button": "📋 批量创建",
+  "batch.cancel": "取消",
+  "batch.title": "批量创建 Agent Key",
+  "batch.hint": "每行一个 user_id, 每个用户创建一个 agent 类型 Key",
+  "batch.placeholder": "admin
+editor
+viewer",
+  "batch.submit": "批量创建",
+  "batch.submitting": "创建中...",
+  "batch.required_users": "请填写用户列表",
+  "batch.desc": "批量创建",
+  "batch.result": "✅ 已创建 {{success}}/{{total}} 个 Key",
+
+  "list.title": "API Key 列表 ({{count}})",
+  "list.empty": "无匹配记录",
+
+  "filter.all": "全部",
+  "filter.active": "有效",
+  "filter.revoked": "已吊销",
+
+  "key.label_prefix": "前缀",
+  "key.label_user": "用户",
+  "key.label_type": "类型",
+  "key.label_scope": "Scope",
+  "key.label_desc": "描述",
+  "key.label_created_at": "创建于",
+  "key.label_expires_at": "过期",
+  "key.label_last_used_at": "最后使用",
+  "key.status_active": "有效",
+  "key.status_revoked": "已吊销",
+
+  "key.revoke_button": "🚫 吊销",
+  "revoke.confirm": "确定吊销此 API Key？",
+  "revoke.success": "✅ 已吊销",
+  "revoke.failed": "吊销失败: {{msg}}",
+
+  "pagination.prev": "‹ 上一页",
+  "pagination.next": "下一页 ›",
+  "pagination.info": "第 {{page}} / {{total}} 页"
+}

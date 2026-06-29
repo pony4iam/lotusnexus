@@ -1,0 +1,35 @@
+{
+  "page_title": "📊 My Knowledge Base",
+  "page_desc": "Personal contribution stats, product line coverage & recent activity",
+
+  "stat.docs_created": "Docs Created",
+  "stat.docs_created_sub": "Out of {{total}} total documents",
+  "stat.edits": "Edits Made",
+  "stat.edits_sub": "Including revisions",
+  "stat.coverage": "Product Lines Covered",
+  "stat.coverage_sub": "Product line statistics",
+  "stat.active_days": "Active Days",
+  "stat.active_days_sub": "Total active contribution days",
+
+  "section.coverage": "📊 Product Line Coverage",
+  "section.type_distribution": "Knowledge Type Distribution",
+  "section.recent_updates": "Recent Updates",
+
+  "coverage.sufficient": "✅ Sufficient",
+  "coverage.needs_supplement": "⚠️ Needs Supplement",
+  "coverage.gap": "🔴 Gap",
+
+  "docs_unit": "docs",
+  "days_unit": "days",
+  "product_lines_unit": "",
+
+  "type.howto": "How-to Guide",
+  "type.troubleshoot": "Troubleshooting",
+  "type.reference": "Reference",
+  "type.config_template": "Config Template",
+  "type.integration_case": "Integration Case",
+
+  "empty.recent_docs": "No recent edits yet",
+
+  "error.load_failed": "Failed to load stats. Please check the API connection."
+}

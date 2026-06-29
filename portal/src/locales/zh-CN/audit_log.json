@@ -1,0 +1,51 @@
+{
+  "page.title": "📋 审计日志",
+  "page.desc": "记录所有知识和认证操作，不可篡改",
+
+  "filter.all_ops": "全部操作",
+  "category.all": "全部",
+  "category.search": "🔍 搜索",
+  "category.read": "📖 浏览",
+  "category.write": "✏️ 写入",
+  "category.share": "🔗 分享",
+  "category.auth": "🔐 登录",
+
+  "table.time": "时间",
+  "table.operation": "操作",
+  "table.user": "用户",
+  "table.target": "目标",
+  "table.source": "来源",
+  "table.status": "状态",
+  "table.detail": "详情",
+
+  "status.success": "成功",
+  "status.fail": "失败",
+
+  "detail.click_to_expand": "点击展开",
+
+  "empty": "暂无审计日志",
+
+  "pagination.prev": "‹ 上一页",
+  "pagination.next": "下一页 ›",
+  "pagination.total": "共 {{count}} 条",
+
+  "op.read": "读取",
+  "op.write": "写入",
+  "op.create": "创建",
+  "op.update": "更新",
+  "op.delete": "删除",
+  "op.search": "搜索",
+  "op.share": "分享",
+  "op.share_revoke": "吊销分享",
+  "op.share_access": "访问分享",
+  "op.login": "登录",
+  "op.logout": "退出",
+  "op.key_create": "创建Key",
+  "op.key_revoke": "吊销Key",
+  "op.config_update": "配置修改",
+
+  "channel.mcp": "MCP",
+  "channel.portal": "Portal",
+  "channel.share": "分享",
+  "channel.api": "API"
+}

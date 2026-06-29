@@ -1,0 +1,11 @@
+{
+  "not_authorized.icon": "🔒",
+  "not_authorized.title": "Insufficient Permissions",
+  "not_authorized.desc": "You do not have permission to access this page or resource. Please contact an administrator if you need access.",
+  "not_authorized.back_btn": "Back to Home",
+
+  "not_found.code": "404",
+  "not_found.title": "Page Not Found",
+  "not_found.desc": "The link you visited may have expired, been deleted, or the path might be incorrect.",
+  "not_found.back_btn": "Back to Home"
+}

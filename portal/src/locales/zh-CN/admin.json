@@ -1,0 +1,79 @@
+{
+  "header.title": "管理后台",
+  "header.desc": "选择要查看的功能",
+  "stats_meta": "已运行 {{days}} 天 · {{n}} 篇文档",
+
+  "groups.security.title": "🛡️ 安全管控",
+  "groups.security.desc": "平台安全策略和访问控制",
+  "groups.ops.title": "📋 知识运营",
+  "groups.ops.desc": "知识库内容管理和质量监控",
+  "groups.system.title": "⚙️ 系统管理",
+  "groups.system.desc": "平台配置和运行监控",
+
+  "tools.users.label": "用户管理",
+  "tools.users.desc": "管理知识库用户账号、角色和状态，支持新建/编辑/重置密码",
+  "tools.users.detail": "管理用户 →",
+  "tools.users.cli": "users",
+
+  "tools.permissions.label": "权限管理",
+  "tools.permissions.desc": "OpenFGA 权限树查看与 Tuple 管理，控制用户和组的访问级别",
+  "tools.permissions.detail": "管理权限 →",
+  "tools.permissions.cli": "perm",
+
+  "tools.apikeys.label": "API Key",
+  "tools.apikeys.desc": "创建和管理 API Key，包括类型（personal / agent / integration）和吊销",
+  "tools.apikeys.detail": "管理 Key →",
+  "tools.apikeys.cli": "apikey",
+
+  "tools.my_knowledge.label": "我的知识库",
+  "tools.my_knowledge.desc": "个人知识贡献统计、内容类型分布、最近编辑和团队排名",
+  "tools.my_knowledge.detail": "查看统计 →",
+  "tools.my_knowledge.cli": "dashboard",
+
+  "tools.gaps.label": "缺口地图",
+  "tools.gaps.desc": "用户搜索未命中的知识缺口。与缺口检测命令对应",
+  "tools.gaps.detail": "查看缺口 →",
+  "tools.gaps.cli": "show gaps",
+
+  "tools.drafts.label": "草稿箱",
+  "tools.drafts.desc": "Agent 自动创建和人工编写的知识草稿，待审核、占位或已拒绝",
+  "tools.drafts.detail": "管理草稿 →",
+  "tools.drafts.cli": "review queue",
+
+  "tools.config.label": "系统配置",
+  "tools.config.desc": "管理平台运行参数，包括会话安全、登录策略和知识库配置",
+  "tools.config.detail": "查看系统参数 →",
+  "tools.config.cli": "config",
+
+  "tools.audit.label": "审计日志",
+  "tools.audit.desc": "所有知识和认证操作的不可篡改记录，可按类型和时间筛选",
+  "tools.audit.detail": "查看日志 →",
+  "tools.audit.cli": "audit",
+
+  "tools.heatmap.label": "质量热力图",
+  "tools.heatmap.desc": "内容时效性、反馈统计和产品线质量概览",
+  "tools.heatmap.detail": "查看质量 →",
+  "tools.heatmap.cli": "audit quality",
+
+  "breadcrumb.manage": "管理后台",
+  "switcher.switch": "切换",
+
+  "system.title": "⚙️ 系统设置",
+  "system.desc": "管理平台运行参数，修改后立即生效",
+  "system.groups.session": "会话安全",
+  "system.groups.security": "登录安全",
+  "system.groups.kb": "知识库",
+  "system.groups.system": "系统",
+  "system.group_descs.session": "登录会话和 Token 相关的安全配置",
+  "system.group_descs.security": "登录失败锁定和验证码相关的安全策略",
+  "system.group_descs.kb": "知识库文档的存储和版本管理配置",
+  "system.group_descs.system": "平台基本信息和运行模式配置",
+  "system.save": "保存",
+  "system.reset": "重置为默认值",
+  "system.reset_confirm": "确定重置所有配置为默认值？",
+  "system.toast.load_failed": "加载配置失败: {{msg}}",
+  "system.toast.saved": "✅ 已保存",
+  "system.toast.save_failed": "保存失败: {{msg}}",
+  "system.toast.reset_done": "✅ 已重置为默认值",
+  "system.toast.reset_failed": "重置失败: {{msg}}"
+}

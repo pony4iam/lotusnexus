@@ -1,0 +1,62 @@
+{
+  "page.title": "🔐 API Key Management",
+  "page.desc": "Create and manage API Keys for Agent and system integration authentication",
+  "load_failed": "Failed to load API Keys: {{msg}}",
+
+  "create.button": "➕ Create API Key",
+  "create.cancel": "Cancel",
+  "create.form.title": "Create API Key",
+  "create.form.user_id": "User ID",
+  "create.form.type": "Type",
+  "create.form.scope": "Scope",
+  "create.form.expiry": "Expiry (days)",
+  "create.form.desc": "Description",
+  "create.form.desc_placeholder": "Optional description",
+  "create.submit": "Confirm Create",
+  "create.submitting": "Creating...",
+  "create.success": "✅ API Key created",
+  "create.failed": "Failed to create: {{msg}}",
+  "create.required_user_id": "Please enter user_id",
+  "create.reveal_warning": "⚠️ The secret key is shown only once at creation",
+  "create.reveal_hint": "Click the text above to select all and copy",
+
+  "batch.button": "📋 Batch Create",
+  "batch.cancel": "Cancel",
+  "batch.title": "Batch Create Agent Keys",
+  "batch.hint": "One user_id per line, creates an agent-type Key for each user",
+  "batch.placeholder": "admin
+editor
+viewer",
+  "batch.submit": "Batch Create",
+  "batch.submitting": "Creating...",
+  "batch.required_users": "Please enter the user list",
+  "batch.desc": "Batch create",
+  "batch.result": "✅ Created {{success}}/{{total}} Keys",
+
+  "list.title": "API Key List ({{count}})",
+  "list.empty": "No matching records",
+
+  "filter.all": "All",
+  "filter.active": "Active",
+  "filter.revoked": "Revoked",
+
+  "key.label_prefix": "Prefix",
+  "key.label_user": "User",
+  "key.label_type": "Type",
+  "key.label_scope": "Scope",
+  "key.label_desc": "Description",
+  "key.label_created_at": "Created",
+  "key.label_expires_at": "Expires",
+  "key.label_last_used_at": "Last Used",
+  "key.status_active": "Active",
+  "key.status_revoked": "Revoked",
+
+  "key.revoke_button": "🚫 Revoke",
+  "revoke.confirm": "Are you sure you want to revoke this API Key?",
+  "revoke.success": "✅ Revoked",
+  "revoke.failed": "Failed to revoke: {{msg}}",
+
+  "pagination.prev": "‹ Prev",
+  "pagination.next": "Next ›",
+  "pagination.info": "Page {{page}} / {{total}}"
+}

@@ -1,0 +1,79 @@
+{
+  "header.title": "Admin Panel",
+  "header.desc": "Select a feature to manage",
+  "stats_meta": "Running {{days}} days · {{n}} documents",
+
+  "groups.security.title": "🛡️ Security & Access",
+  "groups.security.desc": "Platform security policies and access control",
+  "groups.ops.title": "📋 Knowledge Operations",
+  "groups.ops.desc": "Knowledge base content management and quality monitoring",
+  "groups.system.title": "⚙️ System Management",
+  "groups.system.desc": "Platform configuration and operations monitoring",
+
+  "tools.users.label": "User Management",
+  "tools.users.desc": "Manage knowledge base user accounts, roles and status; supports create/edit/reset password",
+  "tools.users.detail": "Manage Users →",
+  "tools.users.cli": "users",
+
+  "tools.permissions.label": "Permissions",
+  "tools.permissions.desc": "OpenFGA permission tree viewer and Tuple management, control user and group access levels",
+  "tools.permissions.detail": "Manage Permissions →",
+  "tools.permissions.cli": "perm",
+
+  "tools.apikeys.label": "API Key",
+  "tools.apikeys.desc": "Create and manage API Keys, including types (personal / agent / integration) and revocation",
+  "tools.apikeys.detail": "Manage Keys →",
+  "tools.apikeys.cli": "apikey",
+
+  "tools.my_knowledge.label": "My Knowledge",
+  "tools.my_knowledge.desc": "Personal knowledge contribution stats, content type distribution, recent edits and team rankings",
+  "tools.my_knowledge.detail": "View Stats →",
+  "tools.my_knowledge.cli": "dashboard",
+
+  "tools.gaps.label": "Gap Map",
+  "tools.gaps.desc": "Knowledge gaps from user searches that returned no results. Corresponds to gap detection command",
+  "tools.gaps.detail": "View Gaps →",
+  "tools.gaps.cli": "show gaps",
+
+  "tools.drafts.label": "Drafts",
+  "tools.drafts.desc": "Agent-auto-created and manually written knowledge drafts, pending review, placeholder or rejected",
+  "tools.drafts.detail": "Manage Drafts →",
+  "tools.drafts.cli": "review queue",
+
+  "tools.config.label": "System Config",
+  "tools.config.desc": "Manage platform runtime parameters including session security, login policy and knowledge base config",
+  "tools.config.detail": "View System Params →",
+  "tools.config.cli": "config",
+
+  "tools.audit.label": "Audit Log",
+  "tools.audit.desc": "Immutable record of all knowledge and authentication operations, filterable by type and time",
+  "tools.audit.detail": "View Logs →",
+  "tools.audit.cli": "audit",
+
+  "tools.heatmap.label": "Quality Heatmap",
+  "tools.heatmap.desc": "Content freshness, feedback stats and product line quality overview",
+  "tools.heatmap.detail": "View Quality →",
+  "tools.heatmap.cli": "audit quality",
+
+  "breadcrumb.manage": "Admin Panel",
+  "switcher.switch": "Switch",
+
+  "system.title": "⚙️ System Settings",
+  "system.desc": "Manage platform runtime parameters, changes take effect immediately",
+  "system.groups.session": "Session Security",
+  "system.groups.security": "Login Security",
+  "system.groups.kb": "Knowledge Base",
+  "system.groups.system": "System",
+  "system.group_descs.session": "Security configuration related to login sessions and tokens",
+  "system.group_descs.security": "Security policies for login failure lockout and captcha",
+  "system.group_descs.kb": "Storage and version management configuration for knowledge base documents",
+  "system.group_descs.system": "Platform basic information and runtime mode configuration",
+  "system.save": "Save",
+  "system.reset": "Reset to Defaults",
+  "system.reset_confirm": "Are you sure you want to reset all configurations to defaults?",
+  "system.toast.load_failed": "Failed to load config: {{msg}}",
+  "system.toast.saved": "✅ Saved",
+  "system.toast.save_failed": "Failed to save: {{msg}}",
+  "system.toast.reset_done": "✅ Reset to defaults",
+  "system.toast.reset_failed": "Failed to reset: {{msg}}"
+}

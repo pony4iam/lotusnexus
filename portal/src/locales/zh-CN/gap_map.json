@@ -1,0 +1,39 @@
+{
+  "page.title": "🗺️ 缺口地图",
+  "page.desc.drill": "按产线 → 能力域 → 缺口清单三层深钻",
+  "page.desc.pl": "{{pl}} — 选择能力域",
+  "page.desc.pl_cap": "{{pl}} › {{cap}} — 缺口清单",
+
+  "stats.total": "总缺口",
+  "stats.pending": "待处理",
+  "stats.wip": "处理中",
+  "stats.done": "已补充",
+
+  "level.pl": "📂 选择产品线",
+  "level.cap": "📁 选择能力域",
+
+  "card.badge": "{{n}} 缺口",
+  "card.cap_count": "{{n}} 个能力域",
+  "card.pending": "{{n}} 项待处理",
+  "card.all_done": "全部已处理",
+  "card.hint_click": "点击查看 →",
+  "card.hint_view": "查看缺口 →",
+
+  "breadcrumb.all": "全部产线",
+
+  "table.col_query": "搜索关键词",
+  "table.col_freq": "频率",
+  "table.col_status": "状态",
+
+  "empty.no_gaps": "暂无缺口",
+  "empty.no_data": "暂无缺口数据",
+  "empty.error": "加载缺口数据失败",
+
+  "status.pending": "待处理",
+  "status.in_progress": "处理中",
+  "status.done": "已补充",
+
+  "act.suggest": "建议",
+  "suggest.create": "建议创建文档: {{suggest}}",
+  "suggest.none": "暂无建议"
+}

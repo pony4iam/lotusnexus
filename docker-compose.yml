@@ -1,0 +1,56 @@
+services:
+  postgres:
+    image: lotusnexus-postgres:16-pgvector
+    environment:
+      POSTGRES_DB: lotusnexus
+      POSTGRES_USER: lotus
+      POSTGRES_PASSWORD: CHANGE_ME
+    ports:
+      - "127.0.0.1:5433:5432"   # pgvector / LotusNexus 内部使用，不对外暴露
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./init-pg.sql:/docker-entrypoint-initdb.d/init-pg.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lotus -d lotusnexus"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  openfga:
+    image: openfga/openfga:v1.5
+    command:
+      - "run"
+      - "--datastore-engine"
+      - "postgres"
+      - "--datastore-uri"
+      - "postgres://lotus:lotus@postgres:5432/lotusnexus?sslmode=disable"
+    environment:
+      OPENFGA_DATASTORE_URI: "postgres://lotus:lotus@postgres:5432/lotusnexus?sslmode=disable"
+    ports:
+      - "127.0.0.1:8083:8080"   # 8080被Hermes-File占，8082被原OpenFGA占，改8083
+      - "127.0.0.1:8084:8081"   # 8081也被占，改8084
+      - "127.0.0.1:3001:3000"   # 3000被占，改3001
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  lotusnexus:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      DATABASE_URL: "postgresql+asyncpg://lotus:lotus@postgres:5432/lotusnexus"
+      OPENFGA_HOST: "openfga"
+      OPENFGA_PORT: "8080"
+      HOST: "0.0.0.0"
+      PORT: "8000"
+    ports:
+      - "8000:8000"   # 替换当前.venv进程
+    depends_on:
+      postgres:
+        condition: service_healthy
+      openfga:
+        condition: service_started
+
+volumes:
+  pgdata:

@@ -1,0 +1,32 @@
+{
+  "page.title": "🔥 Quality Heatmap",
+  "page.desc": "Knowledge base content freshness, feedback stats and product line quality overview",
+
+  "stat.freshness": "Avg Freshness Score",
+  "stat.coverage": "Positive Coverage Rate",
+  "stat.stale": "Stale Documents (needs update)",
+  "stat.pl_coverage": "Product Lines Covered",
+
+  "tab.overview": "📊 Product Line Quality Overview",
+  "tab.stale": "⚠️ Stale Content Review ({{n}})",
+  "tab.feedback": "👍 Feedback Stats ({{n}})",
+
+  "overview.col_pl": "Product Line",
+  "overview.col_docs": "Documents",
+  "overview.col_coverage": "Content Coverage",
+  "overview.col_freshness": "Freshness",
+  "overview.col_stale": "Stale Docs",
+  "overview.empty": "No data",
+
+  "stale.col_title": "Document Title",
+  "stale.col_path": "Path",
+  "stale.col_updated": "Last Updated",
+  "stale.empty": "No stale documents",
+
+  "feedback.col_title": "Document Title",
+  "feedback.col_positive": "Positive Feedback Rate",
+  "feedback.col_total": "Total Feedback",
+  "feedback.col_updated": "Recently Updated",
+  "feedback.days_ago": "{{n}} days ago",
+  "feedback.empty": "No feedback data"
+}

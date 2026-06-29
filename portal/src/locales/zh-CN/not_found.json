@@ -1,0 +1,11 @@
+{
+  "not_authorized.icon": "🔒",
+  "not_authorized.title": "权限不足",
+  "not_authorized.desc": "你没有访问此页面或资源的权限。如需权限，请联系管理员。",
+  "not_authorized.back_btn": "回到首页",
+
+  "not_found.code": "404",
+  "not_found.title": "页面不存在",
+  "not_found.desc": "你访问的链接可能已失效、被删除，或者路径有误。",
+  "not_found.back_btn": "回到首页"
+}

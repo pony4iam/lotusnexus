@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lotus-common"
+version = "0.1.0"
+description = "Lotus 共享后端基础设施库"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.110.0",
+    "pydantic>=2.0",
+    "sqlalchemy[asyncio]>=2.0",
+    "asyncpg>=0.29",
+    "openfga-sdk>=0.3",
+    "pyotp>=2.9",
+    "bcrypt>=4.1",
+    "httpx>=0.27",
+    "pyjwt>=2.8",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

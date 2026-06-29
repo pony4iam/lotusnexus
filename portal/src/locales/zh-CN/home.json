@@ -1,0 +1,14 @@
+{
+  "welcome.title": "欢迎使用 LotusNexus",
+  "welcome.subtitle": "你的 AI 知识库",
+  "welcome.tagline": "IAM &amp; PASG 产品知识中心",
+  "quick.start": "快速开始",
+  "quick.browse": "浏览知识库",
+  "quick.search": "搜索知识",
+  "quick.create": "创建文档",
+  "recent.title": "最近更新",
+  "empty_recent": "暂无最近更新",
+  "stats.total_docs": "总文档数",
+  "stats.coverage": "知识覆盖率",
+  "stats.freshness": "新鲜度"
+}

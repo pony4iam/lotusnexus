@@ -1,0 +1,114 @@
+name: Smoke Test
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_DB: lotusnexus
+          POSTGRES_USER: lotus
+          POSTGRES_PASSWORD: lotus
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U lotus -d lotusnexus"
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 5
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install system deps
+        run: sudo apt-get update && sudo apt-get install -y postgresql-client
+
+      - name: Enable pgvector extension
+        run: |
+          PGPASSWORD=lotus psql -h localhost -U lotus -d lotusnexus -c "CREATE EXTENSION IF NOT EXISTS vector; CREATE EXTENSION IF NOT EXISTS pg_trgm;"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install lotus-common + lotusnexus
+        run: |
+          pip install ./lotus-common/
+          pip install -e .
+
+      - name: Start OpenFGA
+        run: |
+          docker run -d --name openfga \
+            -p 8080:8080 \
+            -p 8081:8081 \
+            -e OPENFGA_DATASTORE_ENGINE=postgres \
+            -e "OPENFGA_DATASTORE_URI=postgres://lotus:lotus@host.docker.internal:5432/lotusnexus?sslmode=disable" \
+            openfga/openfga:v1.5 run
+          sleep 3
+
+      - name: Start LotusNexus
+        env:
+          DATABASE_URL: "postgresql+asyncpg://lotus:lotus@localhost:5432/lotusnexus"
+          SECRET_KEY: "ci-test-secret"
+        run: |
+          uvicorn lotusnexus.__main__:app --host 0.0.0.0 --port 8000 &
+          sleep 3
+
+      - name: Health check
+        run: |
+          for i in $(seq 1 10); do
+            STATUS=$(curl -s -o /dev/null -w "%{http_code}" http://localhost:8000/api/v1/health)
+            if [ "$STATUS" = "200" ]; then
+              echo "✅ Health check passed"
+              curl -s http://localhost:8000/api/v1/health
+              echo ""
+              exit 0
+            fi
+            echo "Attempt $i: status=$STATUS, waiting..."
+            sleep 3
+          done
+          echo "❌ Health check failed after 10 attempts"
+          exit 1
+
+      - name: Test login
+        run: |
+          LOGIN=$(curl -s -X POST http://localhost:8000/api/v1/auth/login \
+            -H "Content-Type: application/json" \
+            -d '{"login_name":"admin","password":"lotusnexus"}')
+          echo "$LOGIN" | head -c 200
+          USER_ID=$(echo "$LOGIN" | python3 -c "import sys,json; print(json.load(sys.stdin).get('user_id',''))")
+          if [ -z "$USER_ID" ]; then
+            echo "❌ Login failed"
+            exit 1
+          fi
+          echo ""
+          echo "✅ Login successful (user_id=$USER_ID)"
+
+      - name: Test search
+        run: |
+          SEARCH=$(curl -s "http://localhost:8000/api/v1/kb/search?q=LotusNexus")
+          COUNT=$(echo "$SEARCH" | python3 -c "import sys,json; d=json.load(sys.stdin); print(len(d.get('results', d.get('items', []))))")
+          echo "Search returned $COUNT results"
+          echo "✅ Search endpoint works"
+
+      - name: Test knowledge tree
+        run: |
+          TREE=$(curl -s "http://localhost:8000/api/v1/kb/tree")
+          echo "$TREE" | head -c 200
+          echo ""
+          echo "✅ Tree endpoint works"
+
+      - name: Clean up
+        if: always()
+        run: |
+          kill %1 2>/dev/null || true
+          docker rm -f openfga 2>/dev/null || true

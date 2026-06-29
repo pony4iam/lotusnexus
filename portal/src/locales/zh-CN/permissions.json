@@ -1,0 +1,56 @@
+{
+  "page.title": "🔑 权限管理",
+  "page.desc": "OpenFGA ReBAC 三视图：按产线、按人员、树形结构",
+
+  "tab.by_pl": "📊 按产线",
+  "tab.by_user": "👥 按人员",
+  "tab.tree": "🌳 树形",
+
+  "view.tree.title": "📋 树形展开",
+
+  "section.init": "⚡ OpenFGA 初始化",
+  "init.btn": "初始化 OpenFGA",
+  "init.in_progress": "初始化中...",
+  "init.success": "✅ OpenFGA 初始化成功",
+  "init.fail": "初始化失败",
+  "init.done": "✅ 成功 (seed: {{count}})",
+  "init.error": "❌ 失败: {{msg}}",
+
+  "section.tuples": "✏️ 关系管理",
+  "tuple.label_user": "User",
+  "tuple.label_relation": "Relation",
+  "tuple.label_object": "Object",
+  "tuple.option_browser": "browser",
+  "tuple.option_reader": "reader",
+  "tuple.option_editor": "editor",
+  "tuple.option_owner": "owner",
+  "tuple.batch_hint": "批量模式：每行一条 user,relation,object",
+  "tuple.batch_placeholder": "group:admin#member,owner,product_line:iam",
+  "tuple.btn_delete": "🗑 删除",
+  "tuple.btn_add": "➕ 添加",
+  "tuple.added": "✅ 已添加 {{count}} 条",
+  "tuple.add_fail": "添加失败: {{msg}}",
+  "tuple.deleted": "✅ 已删除 {{count}} 条",
+  "tuple.delete_fail": "删除失败: {{msg}}",
+  "tuple.rel_count": "{{n}} 关系",
+
+  "section.check": "🔍 权限检查（调试）",
+  "check.btn": "🔍 检查",
+  "check.allowed": "✅ 允许访问",
+  "check.denied": "❌ 拒绝访问",
+  "check.fail": "检查失败: {{msg}}",
+
+  "modal.edit_title": "✏️ 编辑关系",
+  "modal.btn_delete": "🗑 删除",
+  "modal.btn_cancel": "取消",
+  "modal.btn_save": "保存",
+  "modal.confirm_delete": "确定删除「{{user}} → {{relation}} → {{object}}」？",
+  "modal.updated": "✅ 已更新关系",
+  "modal.update_fail": "更新失败: {{msg}}",
+  "modal.deleted": "✅ 已删除",
+  "modal.delete_fail": "删除失败: {{msg}}",
+
+  "empty.no_data": "暂无权限数据",
+  "empty.no_config": "暂无权限配置",
+  "load_fail": "加载权限树失败: {{msg}}"
+}

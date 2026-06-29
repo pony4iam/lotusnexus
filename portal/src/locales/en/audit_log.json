@@ -1,0 +1,51 @@
+{
+  "page.title": "📋 Audit Log",
+  "page.desc": "Records all knowledge and authentication operations — immutable",
+
+  "filter.all_ops": "All Operations",
+  "category.all": "All",
+  "category.search": "🔍 Search",
+  "category.read": "📖 Browse",
+  "category.write": "✏️ Write",
+  "category.share": "🔗 Share",
+  "category.auth": "🔐 Login",
+
+  "table.time": "Time",
+  "table.operation": "Operation",
+  "table.user": "User",
+  "table.target": "Target",
+  "table.source": "Source",
+  "table.status": "Status",
+  "table.detail": "Details",
+
+  "status.success": "Success",
+  "status.fail": "Failure",
+
+  "detail.click_to_expand": "Click to expand",
+
+  "empty": "No audit logs yet",
+
+  "pagination.prev": "‹ Prev",
+  "pagination.next": "Next ›",
+  "pagination.total": "{{count}} total",
+
+  "op.read": "Read",
+  "op.write": "Write",
+  "op.create": "Create",
+  "op.update": "Update",
+  "op.delete": "Delete",
+  "op.search": "Search",
+  "op.share": "Share",
+  "op.share_revoke": "Revoke Share",
+  "op.share_access": "Access Share",
+  "op.login": "Login",
+  "op.logout": "Logout",
+  "op.key_create": "Create Key",
+  "op.key_revoke": "Revoke Key",
+  "op.config_update": "Config Change",
+
+  "channel.mcp": "MCP",
+  "channel.portal": "Portal",
+  "channel.share": "Share",
+  "channel.api": "API"
+}

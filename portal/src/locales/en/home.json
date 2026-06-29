@@ -1,0 +1,14 @@
+{
+  "welcome.title": "Welcome to LotusNexus",
+  "welcome.subtitle": "Your AI Knowledge Base",
+  "welcome.tagline": "IAM &amp; PASG Knowledge Center",
+  "quick.start": "Quick Start",
+  "quick.browse": "Browse Knowledge Base",
+  "quick.search": "Search Knowledge",
+  "quick.create": "Create Document",
+  "recent.title": "Recent Updates",
+  "empty_recent": "No recent updates",
+  "stats.total_docs": "Total Documents",
+  "stats.coverage": "Knowledge Coverage",
+  "stats.freshness": "Freshness"
+}

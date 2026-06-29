@@ -1,0 +1,35 @@
+{
+  "page_title": "📊 我的知识库",
+  "page_desc": "个人知识贡献统计、产品线覆盖和最近动态",
+
+  "stat.docs_created": "已创建文档",
+  "stat.docs_created_sub": "共 {{total}} 篇知识",
+  "stat.edits": "编辑次数",
+  "stat.edits_sub": "含版本记录",
+  "stat.coverage": "产线覆盖",
+  "stat.coverage_sub": "产品线统计",
+  "stat.active_days": "活跃天数",
+  "stat.active_days_sub": "累计创作活跃日",
+
+  "section.coverage": "📊 产品线覆盖",
+  "section.type_distribution": "知识类型分布",
+  "section.recent_updates": "最近更新",
+
+  "coverage.sufficient": "✅ 充足",
+  "coverage.needs_supplement": "⚠️ 待补充",
+  "coverage.gap": "🔴 缺口",
+
+  "docs_unit": "篇",
+  "days_unit": "天",
+  "product_lines_unit": "条",
+
+  "type.howto": "操作指南",
+  "type.troubleshoot": "故障排查",
+  "type.reference": "技术参考",
+  "type.config_template": "配置模板",
+  "type.integration_case": "集成案例",
+
+  "empty.recent_docs": "暂无编辑记录",
+
+  "error.load_failed": "加载统计失败，请检查 API 连接"
+}

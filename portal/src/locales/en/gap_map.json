@@ -1,0 +1,39 @@
+{
+  "page.title": "🗺️ Gap Map",
+  "page.desc.drill": "Product Line → Capability → Gap Items — 3-level drill-down",
+  "page.desc.pl": "{{pl}} — Select a capability domain",
+  "page.desc.pl_cap": "{{pl}} › {{cap}} — Gap Items",
+
+  "stats.total": "Total Gaps",
+  "stats.pending": "Pending",
+  "stats.wip": "In Progress",
+  "stats.done": "Resolved",
+
+  "level.pl": "📂 Select Product Line",
+  "level.cap": "📁 Select Capability Domain",
+
+  "card.badge": "{{n}} gaps",
+  "card.cap_count": "{{n}} capability domains",
+  "card.pending": "{{n}} pending",
+  "card.all_done": "All resolved",
+  "card.hint_click": "Click to view →",
+  "card.hint_view": "View gaps →",
+
+  "breadcrumb.all": "All Product Lines",
+
+  "table.col_query": "Search Query",
+  "table.col_freq": "Frequency",
+  "table.col_status": "Status",
+
+  "empty.no_gaps": "No gaps",
+  "empty.no_data": "No gap data",
+  "empty.error": "Failed to load gap data",
+
+  "status.pending": "Pending",
+  "status.in_progress": "In Progress",
+  "status.done": "Resolved",
+
+  "act.suggest": "Suggest",
+  "suggest.create": "Suggested to create document: {{suggest}}",
+  "suggest.none": "No suggestion"
+}

@@ -1,0 +1,56 @@
+{
+  "page.title": "🔑 Permission Management",
+  "page.desc": "OpenFGA ReBAC — 3 views: by Product Line, by User, Tree",
+
+  "tab.by_pl": "📊 By Product Line",
+  "tab.by_user": "👥 By User",
+  "tab.tree": "🌳 Tree",
+
+  "view.tree.title": "📋 Tree View",
+
+  "section.init": "⚡ OpenFGA Initialization",
+  "init.btn": "Initialize OpenFGA",
+  "init.in_progress": "Initializing...",
+  "init.success": "✅ OpenFGA initialized successfully",
+  "init.fail": "Initialization failed",
+  "init.done": "✅ Success (seed: {{count}})",
+  "init.error": "❌ Failed: {{msg}}",
+
+  "section.tuples": "✏️ Relationship Management",
+  "tuple.label_user": "User",
+  "tuple.label_relation": "Relation",
+  "tuple.label_object": "Object",
+  "tuple.option_browser": "browser",
+  "tuple.option_reader": "reader",
+  "tuple.option_editor": "editor",
+  "tuple.option_owner": "owner",
+  "tuple.batch_hint": "Batch mode: one user,relation,object per line",
+  "tuple.batch_placeholder": "group:admin#member,owner,product_line:iam",
+  "tuple.btn_delete": "🗑 Delete",
+  "tuple.btn_add": "➕ Add",
+  "tuple.added": "✅ Added {{count}} tuple(s)",
+  "tuple.add_fail": "Failed to add: {{msg}}",
+  "tuple.deleted": "✅ Deleted {{count}} tuple(s)",
+  "tuple.delete_fail": "Failed to delete: {{msg}}",
+  "tuple.rel_count": "{{n}} relations",
+
+  "section.check": "🔍 Permission Check (Debug)",
+  "check.btn": "🔍 Check",
+  "check.allowed": "✅ Access Allowed",
+  "check.denied": "❌ Access Denied",
+  "check.fail": "Check failed: {{msg}}",
+
+  "modal.edit_title": "✏️ Edit Relationship",
+  "modal.btn_delete": "🗑 Delete",
+  "modal.btn_cancel": "Cancel",
+  "modal.btn_save": "Save",
+  "modal.confirm_delete": "Are you sure you want to delete 「{{user}} → {{relation}} → {{object}}」?",
+  "modal.updated": "✅ Relationship updated",
+  "modal.update_fail": "Update failed: {{msg}}",
+  "modal.deleted": "✅ Deleted",
+  "modal.delete_fail": "Delete failed: {{msg}}",
+
+  "empty.no_data": "No permission data",
+  "empty.no_config": "No permission configuration",
+  "load_fail": "Failed to load permission tree: {{msg}}"
+}

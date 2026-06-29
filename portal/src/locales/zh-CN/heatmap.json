@@ -1,0 +1,32 @@
+{
+  "page.title": "🔥 质量热力图",
+  "page.desc": "知识库内容时效性、反馈统计和产品线质量概览",
+
+  "stat.freshness": "平均时效性得分",
+  "stat.coverage": "正向覆盖率",
+  "stat.stale": "过时文档（需更新）",
+  "stat.pl_coverage": "产品线覆盖",
+
+  "tab.overview": "📊 产品线质量概览",
+  "tab.stale": "⚠️ 过期内容审查 ({{n}})",
+  "tab.feedback": "👍 反馈统计 ({{n}})",
+
+  "overview.col_pl": "产品线",
+  "overview.col_docs": "文档数",
+  "overview.col_coverage": "内容覆盖率",
+  "overview.col_freshness": "时效性",
+  "overview.col_stale": "过时文档",
+  "overview.empty": "暂无数据",
+
+  "stale.col_title": "文档标题",
+  "stale.col_path": "路径",
+  "stale.col_updated": "最后更新",
+  "stale.empty": "暂无过期文档",
+
+  "feedback.col_title": "文档标题",
+  "feedback.col_positive": "正向反馈率",
+  "feedback.col_total": "总反馈数",
+  "feedback.col_updated": "最近更新",
+  "feedback.days_ago": "{{n}} 天前",
+  "feedback.empty": "暂无反馈数据"
+}

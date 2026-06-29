@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lotusnexus"
+version = "0.2.9"
+description = "LotusNexus — Agent 知识数据面"
+requires-python = ">=3.11"
+dependencies = [
+    "lotus-common>=0.1.0",
+    "fastapi[standard]>=0.110.0",
+    "uvicorn[standard]>=0.29",
+    "sqlalchemy[asyncio]>=2.0",
+    "asyncpg>=0.29",
+    "alembic>=1.13",
+    "pydantic>=2.0",
+    "openfga-sdk>=0.3",
+    "pgvector>=0.3",
+]
